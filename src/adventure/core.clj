@@ -218,10 +218,12 @@
     (println "Game over! You stashed" treasure "treasure(s). Better luck next time!"))
   (assoc state :done true))
 
-(defn quit 
+(defn quit
   "Quits the game."
   [state]
-  (println "Goodbye!")
+  (let [tick (get-in state [:adventurer :tick])
+        treasure (get-in state [:adventurer :treasure])]
+    (println "You left the mansion early. You stashed" treasure "treasures(s) in" tick "moves, but you didn't get to 10 treasures. Better luck next time!"))
   (assoc state :done true))
 
 (defn status
@@ -498,6 +500,7 @@
 
     ;; Quit
     [:quit]        (quit state)
+    [:leave]        (quit state)
     
     ;; Unknown
     :else          (do (println "I don't understand.") state)))
