@@ -395,12 +395,20 @@
     ;; Movement
     [:north]       (go state :north)
     [:go :north]   (go state :north)
+    [:left]       (go state :north)
+    [:go :left]   (go state :north)
     [:south]       (go state :south)
     [:go :south]   (go state :south)
+    [:down]       (go state :south)
+    [:go :down]   (go state :south)
     [:west]       (go state :west)
     [:go :west]   (go state :west)
+    [:left]       (go state :west)
+    [:go :left]   (go state :west)
     [:east]       (go state :east)
     [:go :east]   (go state :east)
+    [:right]       (go state :east)
+    [:go :right]   (go state :east)
 
     ;; Inventory 
     [:inventory] (view-inventory state)
