@@ -55,7 +55,7 @@
                          :east :ballroom
                          :north :nursery
                          :south :boiler-room}
-                   :contents #{:chest :stick}}
+                   :contents #{:chest :diamond}}
 
    :ballroom {:title "in the ballroom"
               :desc "A vast dance floor gleams beneath a dead crystal chandelier. A suit of armor stands at attention, a sword gripped in its metal hand."
@@ -145,13 +145,13 @@
             :dir {:north :dining-room
                   :west :entrance-hall
                   :east :laundry-room}
-            :contents #{:rock}}
+            :contents #{:gold}}
 
    :laundry-room {:title "in the laundry room"
                   :desc "A huge wooden mangle stands against the wall beside a cold copper tub. Sheets hang motionless on a line strung across the ceiling."
                   :dir {:north :kitchen
                         :west :pantry}
-                  :contents #{}}})
+                  :contents #{:chest}}})
 
 (def init-items
   "Initializes all the possible items for the game."
