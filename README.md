@@ -26,7 +26,7 @@ Each room you enter can contain the following items:
 - `quit/leave`: Ends the game.
 
 ## AI Disclaimer
-The rooms in this game were generate in Claude Code. For detailed logs, please check the `docs/ClaudeAdventureProjectLogs.pdf` file.
+The rooms in this game were generated in Claude Code. For detailed logs, please check the `docs/ClaudeAdventureProjectLogs.pdf` file.
 
 ## Running it
 ```
